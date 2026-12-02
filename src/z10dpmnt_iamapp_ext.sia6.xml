@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>Z10DPMNT_IAMAPP_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>Übung 17 Opt</DESCRIPTION>
+     <RESPONSIBLE>CB9980000028</RESPONSIBLE>
+     <MASTER_LANGUAGE>DE</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>ABD</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>ZS4D430_10</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>Z10DPMNT_IAMAPP_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <AUTH>
+     <item>
+      <AUTH_OBJECT>Z10DPMNT</AUTH_OBJECT>
+      <STATUS>U</STATUS>
+      <TEXT>Berechtigung pro Abteilung Übung17</TEXT>
+      <AUTH_ITEM>
+       <item>
+        <UUID>EuiaLJ1/H+G7mKEyv8e+Kg==</UUID>
+        <AUTH_OBJECT>Z10DPMNT</AUTH_OBJECT>
+        <AUTH_OBJECT_INSTANCE>0001</AUTH_OBJECT_INSTANCE>
+        <TEXT>Berechtigung pro Abteilung Übung17</TEXT>
+        <STATUS>U</STATUS>
+        <VALUES>
+         <item>
+          <FIELD>Z10DPMENT</FIELD>
+          <VALUE>ADMIN</VALUE>
+          <VALUES>
+           <item>
+            <UUID>EuiaLJ1/H+G7mKEyv8feKg==</UUID>
+            <LOW_VALUE>ADMIN</LOW_VALUE>
+           </item>
+          </VALUES>
+          <TEXT>Abteilungs-ID</TEXT>
+          <STATUS>U</STATUS>
+         </item>
+         <item>
+          <FIELD>ACTVT</FIELD>
+          <VALUE>Anzeigen</VALUE>
+          <VALUES>
+           <item>
+            <UUID>EuiaLJ1/H+G7mKEyv8f+Kg==</UUID>
+            <LOW_VALUE>03</LOW_VALUE>
+           </item>
+          </VALUES>
+          <TEXT>Aktivität</TEXT>
+          <STATUS>U</STATUS>
+          <IS_ACTVT>X</IS_ACTVT>
+         </item>
+        </VALUES>
+       </item>
+      </AUTH_ITEM>
+     </item>
+    </AUTH>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+    <RTYPE_MIG_STATUS>3</RTYPE_MIG_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>

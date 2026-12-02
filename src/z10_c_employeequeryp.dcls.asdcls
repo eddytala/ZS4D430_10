@@ -1,0 +1,11 @@
+@EndUserText.label: 'Mitarbeiterabfrage (Zugriffskontrolle) Übung17'
+@MappingRole: true
+define role Z10_C_EMPLOYEEQUERYP {
+    grant
+        select
+            on
+                Z10_C_EMPLOYEEQUERYP
+                    where
+                        inheriting conditions from entity Z10_R_Employee;
+                        
+}

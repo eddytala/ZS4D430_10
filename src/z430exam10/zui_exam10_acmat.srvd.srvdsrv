@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Lagerbestand'
+define service ZUI_EXAM10_ACMAT {
+  expose ZR_EXAM10_ACMAT;
+}
